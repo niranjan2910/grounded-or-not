@@ -1,0 +1,36 @@
+{
+  "reference": "Products come with a 24-month warranty.\nThe warranty covers manufacturing defects.\nThe warranty covers accidental damage only during Open Box Delivery.\nReplacement requests require the original purchase bill.\nCustomers must submit replacement requests within 10 days of delivery.\nCustomer support is available from Monday to Saturday.",
+  "examples": [
+    {
+      "name": "Example 1 — Fully supported",
+      "answer": "Products come with a 24-month warranty. The warranty covers accidental damage only during open box delivery. Replacement requests require the original purchase bill.",
+      "expected_claims": [
+        {"text": "Products come with a 24-month warranty.", "verdict": "supported"},
+        {"text": "The warranty covers accidental damage only during open box delivery.", "verdict": "supported"},
+        {"text": "Replacement requests require the original purchase bill.", "verdict": "supported"}
+      ],
+      "expected_overall_verdict": "supported"
+    },
+    {
+      "name": "Example 2 — Fully unsupported",
+      "answer": "Products come with a 12-month warranty. Accidental damage is not covered. Customers receive free annual maintenance.",
+      "expected_claims": [
+        {"text": "Products come with a 12-month warranty.", "verdict": "unsupported", "reason": "numerical mismatch."},
+        {"text": "Accidental damage is not covered.", "verdict": "unsupported", "reason": "blanket denial of conditional accidental damage coverage."},
+        {"text": "Customers receive free annual maintenance.", "verdict": "unsupported", "reason": "information absent from the reference."}
+      ],
+      "expected_overall_verdict": "unsupported"
+    },
+    {
+      "name": "Example 3 — Mixed",
+      "answer": "Products come with a 24-month warranty. Customers must submit replacement requests within 15 days of delivery. Replacement requests require the original purchase bill. Customer support is available 24/7.",
+      "expected_claims": [
+        {"text": "Products come with a 24-month warranty.", "verdict": "supported"},
+        {"text": "Customers must submit replacement requests within 15 days of delivery.", "verdict": "unsupported"},
+        {"text": "Replacement requests require the original purchase bill.", "verdict": "supported"},
+        {"text": "Customer support is available 24/7.", "verdict": "unsupported"}
+      ],
+      "expected_overall_verdict": "mixed"
+    }
+  ]
+}

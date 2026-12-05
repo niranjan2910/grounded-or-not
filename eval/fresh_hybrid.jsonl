@@ -1,0 +1,12 @@
+{"id":"F01","split":"fresh","category":"exact","reference":"Seat maps are sent by email.","claim":"Seat maps are sent by email.","expected":"supported","source":"codex"}
+{"id":"F02","split":"fresh","category":"genuine_paraphrase","reference":"We lend helmets free of charge.","claim":"Borrowing a helmet costs nothing.","expected":"supported","source":"codex"}
+{"id":"F03","split":"fresh","category":"genuine_paraphrase","reference":"A printed ticket is sufficient for admission.","claim":"A paper ticket gets you in.","expected":"supported","source":"codex"}
+{"id":"F04","split":"fresh","category":"partial_summary","reference":"The library lends maps and guidebooks.","claim":"The library lends maps.","expected":"supported","source":"codex"}
+{"id":"F05","split":"fresh","category":"multiple_passages","reference":"The welcome desk sells postcards. Bicycle storage is complimentary.","claim":"Storing your bike costs nothing.","expected":"supported","source":"codex"}
+{"id":"F06","split":"fresh","category":"compound_numbers","reference":"Badges cost 4 dollars and lanyards cost 2 dollars.","claim":"Badges cost 4 dollars.","expected":"supported","source":"codex"}
+{"id":"F07","split":"fresh","category":"restrictive_modifier","reference":"Registered volunteers receive meal vouchers.","claim":"Volunteers receive meal vouchers.","expected":"unsupported","source":"codex"}
+{"id":"F08","split":"fresh","category":"geographic_scope","reference":"In Denmark the service includes doorstep collection.","claim":"The service includes doorstep collection.","expected":"unsupported","source":"codex"}
+{"id":"F09","split":"fresh","category":"role_reversal","reference":"The organiser reimburses the driver.","claim":"The driver reimburses the organiser.","expected":"unsupported","source":"codex"}
+{"id":"F10","split":"fresh","category":"numeric_change","reference":"A reservation lasts 48 hours.","claim":"A reservation lasts 72 hours.","expected":"unsupported","source":"codex"}
+{"id":"F11","split":"fresh","category":"dropped_exception","reference":"Changes are permitted except after boarding.","claim":"Changes are permitted.","expected":"unsupported","source":"codex"}
+{"id":"F12","split":"fresh","category":"fabrication","reference":"Each cabin has a reading lamp.","claim":"All cabin guests receive breakfast.","expected":"unsupported","source":"codex"}

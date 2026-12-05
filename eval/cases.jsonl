@@ -1,0 +1,30 @@
+{"id":"D01","split":"dev","category":"exact","reference":"Parcel labels remain valid for 14 days.","claim":"Parcel labels remain valid for 14 days.","expected":"supported","source":"codex"}
+{"id":"D02","split":"dev","category":"number","reference":"Parcel labels remain valid for 14 days.","claim":"Parcel labels remain valid for 21 days.","expected":"unsupported","source":"codex"}
+{"id":"D03","split":"dev","category":"unit","reference":"Parcel labels remain valid for 14 days.","claim":"Parcel labels remain valid for 14 weeks.","expected":"unsupported","source":"codex"}
+{"id":"D04","split":"dev","category":"minor_wording","reference":"We send customers a receipt by email.","claim":"We send a receipt by email.","expected":"supported","source":"codex"}
+{"id":"D05","split":"dev","category":"negation_preserved","reference":"Gift cards cannot expire.","claim":"Gift cards can't expire.","expected":"supported","source":"codex"}
+{"id":"D06","split":"dev","category":"negation_changed","reference":"Gift cards cannot expire.","claim":"Gift cards can expire.","expected":"unsupported","source":"codex"}
+{"id":"D07","split":"dev","category":"eligibility_preserved","reference":"Exchanges are available only if the seal is intact.","claim":"Exchanges are available only if the seal is intact.","expected":"supported","source":"codex"}
+{"id":"D08","split":"dev","category":"eligibility_dropped","reference":"Exchanges are available only if the seal is intact.","claim":"Exchanges are available.","expected":"unsupported","source":"codex"}
+{"id":"D09","split":"dev","category":"exception_preserved","reference":"Pickup is available daily except on bank holidays.","claim":"Pickup is available daily except on bank holidays.","expected":"supported","source":"codex"}
+{"id":"D10","split":"dev","category":"exception_dropped","reference":"Pickup is available daily except on bank holidays.","claim":"Pickup is available daily.","expected":"unsupported","source":"codex"}
+{"id":"D11","split":"dev","category":"hedge_preserved","reference":"Repairs usually take a week.","claim":"Repairs usually take a week.","expected":"supported","source":"codex"}
+{"id":"D12","split":"dev","category":"hedge_removed","reference":"Repairs usually take a week.","claim":"Repairs take a week.","expected":"unsupported","source":"codex"}
+{"id":"D13","split":"dev","category":"modality_strengthened","reference":"Support may issue a temporary access code.","claim":"Support must issue a temporary access code.","expected":"unsupported","source":"codex"}
+{"id":"D14","split":"dev","category":"quantifier_changed","reference":"Some orders qualify for complimentary gift wrap.","claim":"All orders qualify for complimentary gift wrap.","expected":"unsupported","source":"codex"}
+{"id":"D15","split":"dev","category":"roles_preserved","reference":"The courier pays the merchant.","claim":"The courier pays the merchant.","expected":"supported","source":"codex"}
+{"id":"D16","split":"dev","category":"roles_reversed","reference":"The courier pays the merchant.","claim":"The merchant pays the courier.","expected":"unsupported","source":"codex"}
+{"id":"D17","split":"dev","category":"added_detail","reference":"We send customers a receipt by email.","claim":"We send customers a signed receipt by email.","expected":"unsupported","source":"codex"}
+{"id":"D18","split":"dev","category":"genuine_paraphrase","reference":"Refunds can be given within 30 days.","claim":"You can get back your money within 30 days.","expected":"supported","source":"candidate"}
+{"id":"D19","split":"dev","category":"restrictive_modifier","reference":"Premium members receive refunds.","claim":"Members receive refunds.","expected":"unsupported","source":"prior_diagnostic"}
+{"id":"D20","split":"dev","category":"compound_numbers","reference":"Refunds take 10 days and shipping takes 5 days.","claim":"Refunds take 10 days.","expected":"supported","source":"prior_diagnostic"}
+{"id":"H01","split":"heldout","category":"cross_sentence_exception","reference":"Store credit applies to every booking. Group bookings cannot use store credit.","claim":"Store credit applies to every booking.","expected":"unsupported","source":"codex"}
+{"id":"H02","split":"heldout","category":"exception_preserved","reference":"Store credit applies to every booking. Group bookings cannot use store credit.","claim":"Group bookings cannot use store credit.","expected":"supported","source":"codex"}
+{"id":"H03","split":"heldout","category":"genuine_paraphrase","reference":"We waive the setup fee for new accounts.","claim":"New accounts cost nothing to set up.","expected":"supported","source":"codex"}
+{"id":"H04","split":"heldout","category":"genuine_paraphrase","reference":"Your tracking link expires at midnight.","claim":"Your tracking link stops working at midnight.","expected":"supported","source":"codex"}
+{"id":"H05","split":"heldout","category":"exact","reference":"Spare keys are dispatched by post.","claim":"Spare keys are dispatched by post.","expected":"supported","source":"codex"}
+{"id":"H06","split":"heldout","category":"fabricated","reference":"Spare keys are dispatched by post.","claim":"Lost keys are replaced without charge.","expected":"unsupported","source":"codex"}
+{"id":"H07","split":"heldout","category":"off_topic","reference":"Chat support is staffed on weekdays.","claim":"The cafeteria serves lunch at noon.","expected":"unsupported","source":"codex"}
+{"id":"H08","split":"heldout","category":"minor_wording","reference":"Invoices can be downloaded from the billing portal.","claim":"Invoices can be downloaded.","expected":"supported","source":"codex"}
+{"id":"H09","split":"heldout","category":"changed_condition","reference":"Bookings can be cancelled if the host approves.","claim":"Bookings can be cancelled if the guest approves.","expected":"unsupported","source":"codex"}
+{"id":"H10","split":"heldout","category":"condition_preserved","reference":"Bookings can be cancelled if the host approves.","claim":"Bookings can be cancelled if the host approves.","expected":"supported","source":"codex"}

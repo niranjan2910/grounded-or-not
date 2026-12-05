@@ -1,0 +1,5 @@
+# Optional CPU smoke experiment, tested separately from the deterministic runtime.
+sentence-transformers==5.1.2
+transformers==4.57.3
+torch==2.9.1
+sentencepiece==0.2.1
